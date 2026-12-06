@@ -1,0 +1,16 @@
+# Secrets — never commit keys or credentials
+keystore/
+*.key
+*.pem
+seed*
+*seed-backup*
+password*
+.env
+.env.*
+hosts.yml
+
+# Local dev scaffolding
+p/
+gnowork.toml
+gno-src/
+*.log
